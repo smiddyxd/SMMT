@@ -1,0 +1,25 @@
+{
+  "name": "smmtserver",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --max-old-space-size=6144 index",
+    "seed": "node db/seed",
+    "mig": "node db/migrate"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^0.20.0",
+    "cors": "^2.8.5",
+    "express": "^4.17.1",
+    "morgan": "^1.10.0",
+    "mysql2": "^2.1.0",
+    "nodemailer": "^6.4.14",
+    "sequelize": "^6.3.3",
+    "snoowrap": "^1.21.0",
+    "uuid": "^8.3.0"
+  }
+}

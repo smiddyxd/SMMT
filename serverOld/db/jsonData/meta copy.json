@@ -1,0 +1,34 @@
+{
+  "status": "inactive",
+  "pid": null,
+  "rateLimitResetTime": 0,
+  "lastSessionRawQueries": [{
+      "query": "abc",
+      "time": "all",
+      "subreddit": "aww",
+      "sort": "top",
+      "limit": 300
+    },
+    {
+      "query": "abc",
+      "time": "all",
+      "subreddit": "aww",
+      "sort": "relevance",
+      "limit": 300
+    },
+    {
+      "query": "abc",
+      "time": "all",
+      "subreddit": "aww",
+      "sort": "hot",
+      "limit": 300
+    }],
+  "unfinishedGroupedQueries": []
+}
+{
+  "status": "inactive",
+  "pid": null,
+  "rateLimitResetTime": 0,
+  "lastSessionRawQueries": [],
+  "unfinishedGroupedQueries": []
+}

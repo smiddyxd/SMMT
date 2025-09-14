@@ -1,0 +1,1047 @@
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 6278
+627720
+22
+process took: 33486
+batchIndex 2
+batchIndex 3
+batchIndex 4
+batchIndex 5
+processed chunk 0
+batchIndex 6
+batchIndex 7
+processed chunk 1
+batchIndex 8
+processed chunk 2
+batchIndex 9
+batchIndex 10
+processed chunk 3
+secsUntilReset 415
+editMetaData {
+  rateLimitResetTimes: [ 1604251200005, 1604251200144, 1604251199304 ]
+}
+rateLimitResetTime 1604251199304
+fetchedRequests.length 517
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+11111
+1
+2
+3
+usedQSs [
+  'everyday',  'older',    'windows',  'accent',
+  'secret',    'barrier',  'closer',   'Anybody',
+  'speaking',  'beach',    'Rick',     '1000',
+  'loved',     'privacy',  'racist',   'Dutch',
+  'sitting',   'itself',   'OMG',      'properly',
+  'terrified', 'given',    'strike',   'sex',
+  'Charles',   'Walmart',  '25',       'fuckin',
+  'Jerry',     'included', 'garbage',  'warp',
+  'allow',     'threw',    'grandpa',  'hated',
+  'balloons',  'haikus',   'action',   'Sneak',
+  'tiny',      'Memes',    'alright',  'laughs',
+  'upon',      'June',     'crash',    'huh',
+  'gate',      'John',     'riding',   'English',
+  'Zelda',     'brought',  'thoughts'
+]
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+processed chunk 4
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+processed chunk 5
+0
+processed chunk 6
+2
+JSON file has been saved.
+3
+160
+maxQueriesToGenerate 45
+4
+processed chunk 7
+5
+this.rawRequests 160
+processed chunk 8
+processed chunk 9
+cps 102
+4
+nonSearchQueries 0
+searchQueries 517
+groupedQueries 179
+groupedQueries * 3 537
+finished 166
+unfinished 13
+complementary 0
+withUnfetched 13
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 6240
+623920
+22
+process took: 84853
+processed chunk 0
+processed chunk 1
+processed chunk 2
+processed chunk 3
+processed chunk 4
+processed chunk 5
+processed chunk 6
+processed chunk 7
+processed chunk 8
+processed chunk 9
+cps 103
+batchIndex 0
+secsUntilReset 10
+editMetaData {
+  rateLimitResetTimes: [ 1604251213912, 1604251200144, 1604251199304 ]
+}
+rateLimitResetTime 1604251213912
+fetchedRequests.length 25
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+batchIndex 0
+11111
+1
+2
+3
+usedQSs [
+  'June',    'crash',
+  'huh',     'gate',
+  'John',    'riding',
+  'English', 'Zelda',
+  'brought', 'privacy',
+  'racist',  'Dutch',
+  'sitting', 'itself',
+  'OMG'
+]
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+batchIndex 1
+4
+nonSearchQueries 0
+searchQueries 25
+groupedQueries 15
+groupedQueries * 3 45
+finished 2
+unfinished 13
+complementary 0
+withUnfetched 13
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 5400
+539920
+22
+process took: 10135
+batchIndex 2
+batchIndex 3
+batchIndex 4
+batchIndex 5
+batchIndex 6
+batchIndex 7
+processed chunk 0
+batchIndex 8
+processed chunk 1
+batchIndex 9
+secsUntilReset 541
+editMetaData {
+  rateLimitResetTimes: [ 1604251213912, 1604251799226, 1604251199304 ]
+}
+rateLimitResetTime 1604251799226
+fetchedRequests.length 464
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+11111
+1
+2
+3
+usedQSs [
+  'English', 'Zelda',    'brought',   'thoughts',
+  'Rick',    '1000',     'loved',     'privacy',
+  'racist',  'Dutch',    'sitting',   'itself',
+  'OMG',     'properly', 'terrified', 'given',
+  'strike',  'sex',      'Charles',   'Walmart',
+  '25',      'fuckin',   'Jerry',     'included',
+  'garbage', 'warp',     'allow',     'threw',
+  'grandpa', 'hated',    'balloons',  'haikus',
+  'action',  'Sneak',    'tiny',      'Memes',
+  'alright', 'laughs',   'upon',      'June',
+  'crash',   'huh',      'gate',      'John',
+  'riding'
+]
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+processed chunk 2
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+processed chunk 3
+0
+processed chunk 4
+2
+processed chunk 5
+JSON file has been saved.
+3
+51
+maxQueriesToGenerate 55
+4
+5
+this.rawRequests 51
+batchIndex 0
+processed chunk 6
+batchIndex 1
+batchIndex 2
+processed chunk 7
+batchIndex 3
+batchIndex 4
+processed chunk 8
+4
+nonSearchQueries 0
+searchQueries 464
+groupedQueries 162
+groupedQueries * 3 486
+finished 148
+unfinished 14
+complementary 0
+withUnfetched 14
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 6905
+690420
+22
+process took: 98029
+batchIndex 5
+processed chunk 9
+subs 104
+processed chunk 0
+batchIndex 6
+processed chunk 1
+processed chunk 2
+processed chunk 3
+batchIndex 7
+processed chunk 4
+processed chunk 5
+batchIndex 8
+processed chunk 6
+processed chunk 7
+processed chunk 8
+batchIndex 9
+processed chunk 9
+processed chunk 10
+secsUntilReset 414
+editMetaData {
+  rateLimitResetTimes: [ 1604251799528, 1604251799226, 1604251199304 ]
+}
+rateLimitResetTime 1604251799528
+fetchedRequests.length 493
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+processed chunk 11
+11111
+1
+2
+3
+usedQSs [
+  'Jerry',        'included', 'garbage',  'warp',
+  'allow',        'threw',    'grandpa',  'hated',
+  'balloons',     'haikus',   'action',   'Sneak',
+  'tiny',         'Memes',    'alright',  'laughs',
+  'upon',         'June',     'crash',    'gate',
+  'John',         'Joker',    'chasing',  'pressure',
+  'hero',         'PoetryI',  'switch',   'losing',
+  'directly',     'goat',     'animals',  'block',
+  'cancer',       'volume',   'bunch',    'Spanish',
+  'keys',         'OG',       'Dan',      'saved',
+  'ton',          'Gordon',   'awhile',   'Overwatch',
+  'download',     '1v1',      'slaps',    'animation',
+  'added',        'shock',    'Obama',    'movies',
+  'loses',        'final',    'loose',    'soccer',
+  'Use',          'hang',     'stars',    'Pepsi',
+  'practice',     'Irish',    'National', 'luck',
+  'homework',     'pirate',   'foot',     'drill',
+  'SwaggerSouls', 'alien',    'hour',     'nail',
+  'bowl',         'nights',   'toe',      'incredibly'
+]
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+processed chunk 12
+processed chunk 13
+processed chunk 14
+processed chunk 15
+processed chunk 0
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+processed chunk 16
+processed chunk 17
+processed chunk 18
+subData 105
+CubeWorld 0.062062488000041514
+cursedamongus 0.3312908246537743
+drifties 0.01554276142823718
+Emuwarflashbacks 0.04144765843063239
+frogs 1.358708343484095
+furry 8.067090855948019
+gerbil 0.5029664460075052
+JonWinsTheThrone 0.02994890406459548
+JustMoeThings 0.0699179282780021
+mash 0.20121694753666267
+Nichijou 0.2792611979485562
+SpidermanPS4 4.4697841099257944
+Target 3.3564392557460785
+TimAndEric 0.21635824293951336
+trippieredd 6.628201259875491
+QSs 106
+0
+2
+JSON file has been saved.
+3
+218
+maxQueriesToGenerate 41
+4
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+4
+nonSearchQueries 0
+searchQueries 493
+groupedQueries 170
+groupedQueries * 3 510
+finished 156
+unfinished 14
+complementary 0
+withUnfetched 14
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 7114
+711320
+22
+process took: 76703
+5
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+processed chunk 0
+this.rawRequests 218
+batchIndex 0
+processed chunk 1
+batchIndex 1
+processed chunk 2
+batchIndex 2
+processed chunk 3
+batchIndex 3
+processed chunk 4
+batchIndex 4
+processed chunk 5
+batchIndex 5
+processed chunk 6
+batchIndex 6
+batchIndex 7
+processed chunk 7
+batchIndex 8
+secsUntilReset 280
+editMetaData {
+  rateLimitResetTimes: [ 1604251799528, 1604251799226, 1604251800118 ]
+}
+rateLimitResetTime 1604251800118
+fetchedRequests.length 434
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+11111
+1
+2
+3
+usedQSs [
+  'animation',  'added',        'movies',  'final',
+  'Use',        'stars',        'Pepsi',   'Irish',
+  'National',   'homework',     'pirate',  'foot',
+  'drill',      'SwaggerSouls', 'alien',   'hour',
+  'nail',       'bowl',         'nights',  'toe',
+  'incredibly', 'Joker',        'chasing', 'pressure',
+  'hero',       'PoetryI',      'switch',  'losing',
+  'directly',   'goat',         'animals', 'block',
+  'cancer',     'volume',       'bunch',   'Spanish',
+  'keys',       'OG',           'Dan',     'saved',
+  'ton',        'Gordon',       'awhile',  'Overwatch',
+  'download',   '1v1',          'slaps',   'shock',
+  'Obama',      'loses',        'loose',   'soccer',
+  'hang',       'practice',     'luck'
+]
+processed chunk 8
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+processed chunk 9
+processed chunk 10
+processed chunk 0
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+processed chunk 11
+processed chunk 12
+processed chunk 13
+0
+processed chunk 14
+processed chunk 15
+processed chunk 16
+2
+JSON file has been saved.
+3
+140
+maxQueriesToGenerate 47
+4
+processed chunk 17
+processed chunk 18
+processed chunk 19
+processed chunk 20
+processed chunk 21
+processed chunk 22
+processed chunk 23
+5
+processed chunk 24
+this.rawRequests 140
+processed chunk 25
+processed chunk 26
+processed chunk 27
+4
+nonSearchQueries 0
+searchQueries 431
+groupedQueries 151
+groupedQueries * 3 453
+finished 137
+unfinished 14
+complementary 0
+withUnfetched 14
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 7387
+738620
+22
+process took: 229716
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+processed chunk 28
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+processed chunk 29
+processed chunk 30
+processed chunk 31
+processed chunk 32
+processed chunk 33
+batchIndex 0
+processed chunk 34
+secsUntilReset 10
+editMetaData {
+  rateLimitResetTimes: [ 1604251814978, 1604251799226, 1604251800118 ]
+}
+rateLimitResetTime 1604251814978
+fetchedRequests.length 40
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+batchIndex 0
+11111
+1
+2
+3
+usedQSs [
+  'download', '1v1',
+  'slaps',    'animation',
+  'added',    'movies',
+  'loses',    'final',
+  'Use',      'hang',
+  'stars',    'practice',
+  'Irish',    'Joker',
+  'chasing',  'pressure',
+  'hero',     'PoetryI',
+  'switch'
+]
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+batchIndex 1
+processed chunk 35
+batchIndex 2
+batchIndex 3
+batchIndex 4
+processed chunk 36
+batchIndex 5
+batchIndex 6
+processed chunk 37
+batchIndex 7
+batchIndex 8
+processed chunk 38
+batchIndex 9
+batchIndex 10
+secsUntilReset 540
+editMetaData {
+  rateLimitResetTimes: [ 1604251814978, 1604252399753, 1604251800118 ]
+}
+rateLimitResetTime 1604252399753
+fetchedRequests.length 525
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+processed chunk 39
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+processed chunk 40
+processed chunk 41
+processed chunk 42
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+processed chunk 43
+processed chunk 44
+processed chunk 45
+0
+processed chunk 46
+processed chunk 47
+2
+processed chunk 48
+JSON file has been saved.
+3
+141
+maxQueriesToGenerate 47
+4
+processed chunk 49
+processed chunk 50
+processed chunk 51
+processed chunk 52
+processed chunk 53
+processed chunk 54
+processed chunk 55
+4
+nonSearchQueries 0
+searchQueries 40
+groupedQueries 19
+groupedQueries * 3 57
+finished 7
+unfinished 12
+complementary 0
+withUnfetched 12
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 6392
+639120
+22
+process took: 239399
+11111
+1
+
+11111
+1
+2
+3
+usedQSs [
+  'awhile',     'loose',   'Pepsi',    'losing',    'directly',
+  'goat',       'animals', 'block',    'cancer',    'volume',
+  'bunch',      'Spanish', 'keys',     'OG',        'Dan',
+  'saved',      'ton',     'Gordon',   'Overwatch', 'download',
+  '1v1',        'slaps',   'added',    'shock',     'Obama',
+  'loses',      'soccer',  'hang',     'stars',     'practice',
+  'Irish',      'Jameson', 'Morgan',   'Trailer',   'Giant',
+  'Musical',    'Alex',    'polite',   'Thanos',    'Lucas',
+  'Australian', 'Psycho',  'wasp',     'Official',  'Ben',
+  'Tony',       'smooth',  'Ninja',    'drugs',     'Spoilers',
+  'changed',    'German',  'saves',    'Facebook',  'HD',
+  'feet',       'Josh',    'IRL',      'streets',   'Bean',
+  'animated',   'Gary',    'Donald',   'course',    'hitting',
+  'dangerous',  'Endgame', 'Bond',     'jazz',      'HaikuThe',
+  'Jonah',      'born',    'Jurassic', 'encounter', 'Yoda',
+  'George',     'News',    'neighbor'
+]
+5
+processed chunk 56
+this.rawRequests 141
+batchIndex 0
+processed chunk 57
+batchIndex 1
+batchIndex 2
+processed chunk 58
+processed chunk 59
+processed chunk 60
+secsUntilReset 10
+editMetaData {
+  rateLimitResetTimes: [ 1604252102915, 1604252399753, 1604251800118 ]
+}
+rateLimitResetTime 1604252102915
+fetchedRequests.length 152
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+processed chunk 61
+processed chunk 62
+processed chunk 63
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+processed chunk 64
+processed chunk 65
+processed chunk 66
+processed chunk 67
+0
+processed chunk 68
+processed chunk 69
+processed chunk 70
+2
+JSON file has been saved.
+3
+199
+maxQueriesToGenerate 42
+4
+processed chunk 71
+processed chunk 72
+processed chunk 73
+processed chunk 74
+processed chunk 75
+processed chunk 76
+processed chunk 77
+4
+nonSearchQueries 0
+searchQueries 516
+groupedQueries 177
+groupedQueries * 3 531
+finished 165
+unfinished 12
+complementary 0
+withUnfetched 12
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 6588
+658720
+22
+process took: 265884
+11111
+1
+2
+3
+usedQSs [
+  'News',      'neighbor', 'Trailer',  'Giant',
+  'Musical',   'Alex',     'polite',   'Thanos',
+  'Psycho',    'wasp',     'Official', 'Ben',
+  'Tony',      'smooth',   'Ninja',    'drugs',
+  'Spoilers',  'changed',  'German',   'saves',
+  'Facebook',  'HD',       'feet',     'Josh',
+  'IRL',       'streets',  'Bean',     'animated',
+  'Gary',      'Donald',   'course',   'hitting',
+  'dangerous', 'Endgame',  'Bond',     'jazz',
+  'HaikuThe',  'Jonah',    'born',     'Jurassic',
+  'encounter', 'Yoda',     'George',   'Gen',
+  '2017'
+]
+5
+processed chunk 78
+this.rawRequests 199
+batchIndex 0
+batchIndex 1
+processed chunk 79
+batchIndex 2
+processed chunk 80
+batchIndex 3
+batchIndex 4
+processed chunk 81
+secsUntilReset 53
+editMetaData {
+  rateLimitResetTimes: [ 1604252401736, 1604252399753, 1604251800118 ]
+}
+rateLimitResetTime 1604252401736
+fetchedRequests.length 239
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+processed chunk 82
+processed chunk 83
+processed chunk 84
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+processed chunk 85
+processed chunk 86
+processed chunk 87
+0
+processed chunk 88
+processed chunk 89
+processed chunk 90
+2
+processed chunk 91
+JSON file has been saved.
+3
+312
+maxQueriesToGenerate 33
+4
+processed chunk 92
+processed chunk 93
+processed chunk 94
+processed chunk 95
+processed chunk 96
+processed chunk 97
+5
+this.rawRequests 312
+batchIndex 0
+processed chunk 98
+batchIndex 1
+4
+nonSearchQueries 0
+searchQueries 140
+groupedQueries 47
+groupedQueries * 3 141
+finished 46
+unfinished 1
+complementary 0
+withUnfetched 1
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 6879
+687820
+22
+process took: 241836
+11111
+1
+2
+3
+usedQSs [
+  '2016',    'Jon',      'tears',
+  'sing',    'users',    'Doom',
+  'profile', 'mall',     'facial',
+  'special', 'noticed',  'cosplay',
+  'cannot',  'Avengers', 'sucks',
+  'Gen',     '2017',     'ruins',
+  'Demons',  'Jameson',  'Morgan',
+  'phones',  'Alex',     'corn',
+  'Giant',   'Musical',  'feet',
+  'lesson',  'November', 'kicks'
+]
+batchIndex 2
+processed chunk 99
+batchIndex 3
+batchIndex 4
+processed chunk 100
+batchIndex 5
+batchIndex 6
+processed chunk 101
+batchIndex 7
+batchIndex 8
+batchIndex 9
+processed chunk 102
+batchIndex 10
+secsUntilReset 405
+editMetaData {
+  rateLimitResetTimes: [ 1604252999382, 1604252399753, 1604251800118 ]
+}
+rateLimitResetTime 1604252999382
+fetchedRequests.length 519
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+processed chunk 103
+processed chunk 104
+processed chunk 105
+processed chunk 106
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+processed chunk 107
+processed chunk 108
+processed chunk 109
+processed chunk 110
+4
+processed chunk 111
+processed chunk 112
+processed chunk 113
+2
+processed chunk 114
+JSON file has been saved.
+3
+81
+maxQueriesToGenerate 52
+4
+processed chunk 115
+processed chunk 116
+processed chunk 117
+processed chunk 118
+processed chunk 119
+5
+processed chunk 120
+this.rawRequests 81
+batchIndex 0
+processed chunk 121
+4
+nonSearchQueries 1
+searchQueries 235
+groupedQueries 82
+groupedQueries * 3 246
+finished 73
+unfinished 9
+complementary 0
+withUnfetched 9
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 5081
+508020
+22
+process took: 247886
+11111
+1
+2
+3
+usedQSs [
+  'polite',    'Thanos',   'Lucas',     'Australian',
+  'wasp',      'lizard',   'Ben',       'Tony',
+  'Inner',     'Ninja',    'card',      'Spoilers',
+  'boyfriend', 'rapper',   'German',    'saves',
+  'convinced', 'TikToker', 'Facebook',  'ruins',
+  'Demons',    'Jameson',  'Morgan',    'phones',
+  'Alex',      'corn',     'Giant',     'Musical',
+  'feet',      'lesson',   'November',  'kicks',
+  'Gen',       'rains',    'ONE',       'Mission',
+  'Africa',    'CSGO',     'October',   'Korean',
+  '|',         'scares',   'MemeHaiku', 'Area',
+  '51',        'knock',    'nobody'
+]
+processed chunk 122
+batchIndex 1
+batchIndex 2
+processed chunk 123
+batchIndex 3
+processed chunk 124
+batchIndex 4
+batchIndex 5
+processed chunk 125
+batchIndex 6
+processed chunk 126
+batchIndex 7
+batchIndex 8
+processed chunk 127
+batchIndex 9
+
+<--- Last few GCs --->
+
+[7544:0000021DA3F264A0] 19051721 ms: Mark-sweep 2043.7 (2059.0) -> 2040.2 (2049.0) MB, 1458.3 / 0.0 ms  (+ 229.5 ms in 326 steps since start of marking, biggest step 27.6 ms, walltime since start of marking 1739 ms) (average mu = 0.252, current mu = 0.267[7544:0000021DA3F264A0] 19053269 ms: Mark-sweep 2044.1 (2051.7) -> 2040.0 (2049.2) MB, 1486.2 / 0.0 ms  (+ 46.2 ms in 4 steps since start of marking, biggest step 36.6 ms, walltime since start of marking 1539 ms) (average mu = 0.139, current mu = 0.010) a
+
+<--- JS stacktrace --->
+
+==== JS stack trace =========================================
+
+Security context: 0x03b4d2a008d1 <JSObject>
+    0: builtin exit frame: parse(this=0x03b4d2a1ec89 <Object map = 0000009E79883549>,0x0066fbf00119 <Very long string[472197]>,0x03b4d2a1ec89 <Object map = 0000009E79883549>)
+
+    1: /* anonymous */ [00000016CB0FCF21] [C:\files\coding\SMMT\server\app\crawl\Crawler\fetchRequests\fetchRequestsInBatches.js:31] [bytecode=000002133716F219 offset=49](this=0x014966e2fed9 <EventEmitter map = 000002F5311...
+
+FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
+ 1: 00007FF72D4E363F napi_wrap+128063
+ 2: 00007FF72D482836 v8::base::CPU::has_sse+35142
+ 3: 00007FF72D4834F6 v8::base::CPU::has_sse+38406
+ 4: 00007FF72DC99F4E v8::Isolate::ReportExternalAllocationLimitReached+94
+ 5: 00007FF72DC82021 v8::SharedArrayBuffer::Externalize+833
+ 6: 00007FF72DB4E57C v8::internal::Heap::EphemeronKeyWriteBarrierFromCode+1436
+ 7: 00007FF72DB597D0 v8::internal::Heap::ProtectUnprotectedMemoryChunks+1312
+ 8: 00007FF72DB562F4 v8::internal::Heap::PageFlagsAreConsistent+3204
+ 9: 00007FF72DB4BB13 v8::internal::Heap::CollectGarbage+1283
+10: 00007FF72DB4A184 v8::internal::Heap::AddRetainedMap+2452
+11: 00007FF72DB648F0 v8::internal::Factory::AllocateRawWithAllocationSite+96
+12: 00007FF72DB6ED32 v8::internal::Factory::NewJSObjectFromMap+50
+13: 00007FF72DA90027 v8::internal::TimedHistogram::Stop+48183
+14: 00007FF72DA93018 v8::internal::TimedHistogram::Stop+60456
+15: 00007FF72DA9155A v8::internal::TimedHistogram::Stop+53610
+16: 00007FF72DC13219 v8::internal::Builtins::builtin_handle+83385
+17: 00007FF72DC1376E v8::internal::Builtins::builtin_handle+84750
+18: 00007FF72E0E4EDD v8::internal::SetupIsolateDelegate::SetupHeap+546893
+19: 00007FF72E069D8C v8::internal::SetupIsolateDelegate::SetupHeap+42748
+ce start of marking 1739 ms) (average mu = 0.252, current mu = 0.267[7544:0000021DA3F264A0] 19053269 ms: Mark-sweep 2044.1 (2051.7) -> 2040.0 (2049.2) MB, 1486.2 / 0.0 ms  (+ 46.2 ms in 4 steps since start of marking, biggest step 36.6 ms, walltime since start of marking 1539 ms) (average mu = 0.139, current mu = 0.010) a
+
+<--- JS stacktrace --->
+
+==== JS stack trace =========================================
+
+Security context: 0x03b4d2a008d1 <JSObject>
+    0: builtin exit frame: parse(this=0x03b4d2a1ec89 <Object map = 0000009E79883549>,0x0066fbf00119 <Very long string[472197]>,0x03b4d2a1ec89 <Object map = 0000009E79883549>)
+
+    1: /* anonymous */ [00000016CB0FCF21] [C:\files\coding\SMMT\server\app\crawl\Crawler\fetchRequests\fetchRequestsInBatches.js:31] [bytecode=000002133716F219 offset=49](this=0x014966e2fed9 <EventEmitter map = 000002F5311...
+
+FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
+ 1: 00007FF72D4E363F napi_wrap+128063
+ 2: 00007FF72D482836 v8::base::CPU::has_sse+35142
+ 3: 00007FF72D4834F6 v8::base::CPU::has_sse+38406
+ 4: 00007FF72DC99F4E v8::Isolate::ReportExternalAllocationLimitReached+94
+ 5: 00007FF72DC82021 v8::SharedArrayBuffer::Externalize+833
+ 6: 00007FF72DB4E57C v8::internal::Heap::EphemeronKeyWriteBarrierFromCode+1436
+ 7: 00007FF72DB597D0 v8::internal::Heap::ProtectUnprotectedMemoryChunks+1312
+ 8: 00007FF72DB562F4 v8::internal::Heap::PageFlagsAreConsistent+3204
+ 9: 00007FF72DB4BB13 v8::internal::Heap::CollectGarbage+1283
+10: 00007FF72DB4A184 v8::internal::Heap::AddRetainedMap+2452
+11: 00007FF72DB648F0 v8::internal::Factory::AllocateRawWithAllocationSite+96
+12: 00007FF72DB6ED32 v8::internal::Factory::NewJSObjectFromMap+50
+13: 00007FF72DA90027 v8::internal::TimedHistogram::Stop+48183
+14: 00007FF72DA93018 v8::internal::TimedHistogram::Stop+60456
+15: 00007FF72DA9155A v8::internal::TimedHistogram::Stop+53610
+16: 00007FF72DC13219 v8::internal::Builtins::builtin_handle+83385
+17: 00007FF72DC1376E v8::internal::Builtins::builtin_handle+84750
+18: 00007FF72E0E4EDD v8::internal::SetupIsolateDelegate::SetupHeap+546893
+19: 00007FF72E069D8C v8::internal::SetupIsolateDelegate::SetupHeap+42748
+20: 00000367791BA7C7

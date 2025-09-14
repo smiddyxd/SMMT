@@ -1,0 +1,5 @@
+{
+  "message": "asdasd is not defined",
+  "name": "ReferenceError",
+  "stack": "ReferenceError: asdasd is not defined\n    at asyncForEach (C:\\files\\coding\\SMMT\\server\\utils\\index.js:44:15)\n    at getCombinedArr (C:\\files\\coding\\SMMT\\server\\app\\crawl\\index.js:33:9)\n    at async process.<anonymous> (C:\\files\\coding\\SMMT\\server\\app\\crawl\\index.js:15:17)"
+}

@@ -1,0 +1,97 @@
+{
+  "name": "StatusCodeError",
+  "statusCode": 429,
+  "message": "429 - {\"message\":\"Too Many Requests\",\"error\":429}",
+  "error": {
+    "message": "Too Many Requests",
+    "error": 429
+  },
+  "options": {
+    "gzip": true,
+    "json": true,
+    "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.88 Safari/537.36"
+    },
+    "baseUrl": "https://oauth.reddit.com",
+    "qs": {
+      "raw_json": 1,
+      "count": 9999,
+      "subreddit": "aww",
+      "sort": "top",
+      "limit": 100,
+      "restrictSr": true,
+      "syntax": "plain",
+      "t": "all",
+      "q": "us",
+      "restrict_sr": true,
+      "after": "t3_enmqyk"
+    },
+    "auth": {
+      "bearer": "308562823005--sleyWdUtIPsHVZExf1Vv0jPlpg"
+    },
+    "resolveWithFullResponse": true,
+    "timeout": 30000,
+    "uri": "r/aww/search",
+    "method": "GET",
+    "simple": true,
+    "transform2xxOnly": false
+  },
+  "response": {
+    "statusCode": 429,
+    "body": {
+      "message": "Too Many Requests",
+      "error": 429
+    },
+    "headers": {
+      "connection": "close",
+      "content-length": "46",
+      "content-type": "application/json; charset=UTF-8",
+      "x-ua-compatible": "IE=edge",
+      "x-ratelimit-remaining": "0",
+      "x-ratelimit-used": "605",
+      "x-ratelimit-reset": "425",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block",
+      "access-control-allow-origin": "*",
+      "access-control-expose-headers": "X-Moose",
+      "cache-control": "max-age=0, must-revalidate",
+      "x-moose": "majestic",
+      "accept-ranges": "bytes",
+      "date": "Wed, 09 Sep 2020 06:52:55 GMT",
+      "via": "1.1 varnish",
+      "set-cookie": [
+        "loid=000000000080zsfblv.2.1599634375726.Z0FBQUFBQmZXSHZIdTUtUUN6VGhSaGVKeUdaYzhfRVVjRkdjNllQOWJqU1hrWjJkTEJsM3hSXzB2MDY1b0JqMXVCamxxTXBVcmlfM3k0OVVIeVIwQnBjeGNNUlY4bm9tVjFFSmFUVzBtSzAyV0puQktuRTNRbG9DZHVFRmwxMU92c2s2eHBmQmY2bUU; Domain=reddit.com; Max-Age=63071999; Path=/; expires=Fri, 09-Sep-2022 06:52:55 GMT; secure; SameSite=None; Secure",
+        "session_tracker=CmOFpR1zAPMkTZZvjp.0.1599634375726.Z0FBQUFBQmZXSHZIRmwyeHdUaG8wYXRCWXR1ZVhNY1hzeTJkXzRDZEtNMEFWV2ZUVnRFSzZxa2ZwUjlHbWRMSDJyLUFMb2dTX3dUQncyRVZnYlVqYTdGNmVuZWc3c0JtT2ZvclVyWmVSV3FaTkxGbFBLVEc1UmJiUUQ2TlRxd2k4RUpFVVg1ampUT1c; Domain=reddit.com; Max-Age=7199; Path=/; expires=Wed, 09-Sep-2020 08:52:55 GMT; secure; SameSite=None; Secure",
+        "csv=1; Max-Age=63072000; Domain=.reddit.com; Path=/; Secure; SameSite=None",
+        "edgebucket=QJLTWUrsYxHw9lovSs; Domain=reddit.com; Max-Age=63071999; Path=/;  secure"
+      ],
+      "strict-transport-security": "max-age=15552000; includeSubDomains; preload",
+      "server": "snooserv"
+    },
+    "request": {
+      "uri": {
+        "protocol": "https:",
+        "slashes": true,
+        "auth": null,
+        "host": "oauth.reddit.com",
+        "port": null,
+        "hostname": "oauth.reddit.com",
+        "hash": null,
+        "search": "?raw_json=1&count=9999&subreddit=aww&sort=top&limit=100&restrictSr=true&syntax=plain&t=all&q=us&restrict_sr=true&after=t3_enmqyk",
+        "query": "raw_json=1&count=9999&subreddit=aww&sort=top&limit=100&restrictSr=true&syntax=plain&t=all&q=us&restrict_sr=true&after=t3_enmqyk",
+        "pathname": "/r/aww/search",
+        "path": "/r/aww/search?raw_json=1&count=9999&subreddit=aww&sort=top&limit=100&restrictSr=true&syntax=plain&t=all&q=us&restrict_sr=true&after=t3_enmqyk",
+        "href": "https://oauth.reddit.com/r/aww/search?raw_json=1&count=9999&subreddit=aww&sort=top&limit=100&restrictSr=true&syntax=plain&t=all&q=us&restrict_sr=true&after=t3_enmqyk"
+      },
+      "method": "get",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.88 Safari/537.36",
+        "authorization": "Bearer 308562823005--sleyWdUtIPsHVZExf1Vv0jPlpg",
+        "accept-encoding": "gzip, deflate",
+        "accept": "application/json",
+        "content-length": 0
+      }
+    }
+  }
+}

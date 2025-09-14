@@ -1,0 +1,1039 @@
+processed chunk 8
+processed chunk 9
+cps 53
+processed chunk 0
+processed chunk 1
+processed chunk 2
+processed chunk 3
+processed chunk 4
+processed chunk 5
+processed chunk 6
+processed chunk 7
+batchIndex 0
+processed chunk 8
+batchIndex 1
+processed chunk 9
+cps 54
+batchIndex 2
+batchIndex 3
+batchIndex 4
+secsUntilReset 555
+editMetaData {
+  rateLimitResetTimes: [ 1604163600679, 1604163000474, 1604163000127 ]
+}
+rateLimitResetTime 1604163600679
+fetchedRequests.length 224
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+11111
+1
+2
+3
+usedQSs [
+  'night',  'ones',     'Gotta',
+  'being',  'anyone',   'Abrupt',
+  'many',   'accurate', 'wanted',
+  'actual', 'shows',    'else',
+  'lol',    'Super',    'wrong',
+  'doing',  'B',        'fire',
+  'pure',   'though',   'should',
+  'Maybe',  'water',    'watching',
+  '7',      'bad',      'voice',
+  'k',      'end',      'beautiful',
+  'record'
+]
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+JSON file has been saved.
+4
+nonSearchQueries 0
+searchQueries 155
+groupedQueries 56
+groupedQueries * 3 168
+finished 46
+unfinished 10
+complementary 0
+withUnfetched 10
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 7418
+741720
+22
+process took: 8906
+JSON file has been saved.
+0
+2
+JSON file has been saved.
+3
+428
+maxQueriesToGenerate 23
+4
+5
+this.rawRequests 428
+batchIndex 0
+batchIndex 1
+batchIndex 2
+batchIndex 3
+batchIndex 4
+batchIndex 5
+batchIndex 6
+secsUntilReset 496
+editMetaData {
+  rateLimitResetTimes: [ 1604163600679, 1604163599970, 1604163000127 ]
+}
+rateLimitResetTime 1604163599970
+fetchedRequests.length 313
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+11111
+1
+2
+3
+usedQSs [
+  'bad',       'voice',     'end',
+  'beautiful', 'record',    'though',
+  'should',    'water',     'watching',
+  '7',         'k',         'Maybe',
+  'perfect',   'spot',      'HaikuMeme',
+  'laughed',   'done',      'wanna',
+  'xpost',     'kitty',     'food',
+  'WCGW',      'high',      'Dancing',
+  'class',     'shot',      'road',
+  '4',         'close',     'account',
+  'kinda',     'Challenge', 'hand',
+  'clip',      'things'
+]
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+JSON file has been saved.
+4
+nonSearchQueries 0
+searchQueries 313
+groupedQueries 111
+groupedQueries * 3 333
+finished 98
+unfinished 13
+complementary 0
+withUnfetched 13
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 6697
+669620
+22
+process took: 17344
+0
+JSON file has been saved.
+processed chunk 0
+2
+processed chunk 1
+JSON file has been saved.
+3
+166
+maxQueriesToGenerate 45
+4
+5
+processed chunk 2
+this.rawRequests 166
+batchIndex 0
+batchIndex 1
+processed chunk 3
+batchIndex 2
+batchIndex 3
+processed chunk 4
+batchIndex 4
+processed chunk 5
+batchIndex 5
+[warning] Received status code 504 from reddit. Retrying request (attempt 2/3)...
+batchIndex 6
+secsUntilReset 400
+editMetaData {
+  rateLimitResetTimes: [ 1604163600679, 1604163599970, 1604163600212 ]
+}
+rateLimitResetTime 1604163600212
+fetchedRequests.length 319
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+11111
+1
+2
+3
+usedQSs [
+  'account',   'kinda',       'Challenge', 'hand',
+  'things',    'perfect',     'spot',      'HaikuMeme',
+  'laughed',   'done',        'wanna',     'xpost',
+  'kitty',     'food',        'WCGW',      'high',
+  'Dancing',   'class',       'shot',      'road',
+  '4',         'close',       'clip',      'dead',
+  'bro',       'interesting', 'takes',     'Imagine',
+  'filter',    'god',         'tell',      'play',
+  'Minecraft', 'Tim',         'character', 'house',
+  'reaction',  'caught',      'very',      'someone',
+  'horse',     'app',         'repost',    'happens',
+  'Streamer',  'Among',       'Id',        'yall',
+  'live',      'Please',      'part',      'scary',
+  'wasnt',     'far',         'God',       'train',
+  'aint',      'credit',      'SpiderMan', 'Up',
+  'sent',      'VR',          'kids',      'expecting',
+  'remember',  'trick',       'through',   'scare'
+]
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+processed chunk 6
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+processed chunk 7
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+JSON file has been saved.
+processed chunk 8
+4
+nonSearchQueries 0
+searchQueries 319
+groupedQueries 109
+groupedQueries * 3 327
+finished 102
+unfinished 7
+complementary 0
+withUnfetched 7
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 7396
+739520
+22
+process took: 44334
+JSON file has been saved.
+processed chunk 9
+0
+cps 55
+2
+JSON file has been saved.
+3
+387
+maxQueriesToGenerate 27
+4
+5
+this.rawRequests 387
+processed chunk 0
+processed chunk 1
+processed chunk 2
+processed chunk 3
+processed chunk 4
+processed chunk 5
+processed chunk 6
+processed chunk 7
+processed chunk 8
+processed chunk 9
+subs 56
+processed chunk 0
+processed chunk 1
+processed chunk 2
+processed chunk 3
+processed chunk 4
+processed chunk 5
+processed chunk 6
+processed chunk 7
+processed chunk 8
+processed chunk 9
+processed chunk 10
+processed chunk 11
+processed chunk 12
+processed chunk 13
+processed chunk 14
+processed chunk 15
+processed chunk 16
+processed chunk 17
+subData 57
+AccidentalComedy 0.28624614402723114
+aggies 0.9818113160047832
+AnimalbeingEngineers 0.012123803087777272
+AzureLane 2.7810791537912998
+BirdsBeingDicks 0.13193186167942006
+BitchImATrain 0.10873764124579152
+BoomersBeingFools 0.11440785379518081
+brexit 1.2211752052876752
+carcrashgifs 0.00019196467167500124
+cathappened 0.00007631347008530521
+CatSalami 0.020056951221605362
+chillsnarrator 0.163076528706105
+ClashOfClans 4.280414043766478
+classicwow 2.8029717124844735
+CloneDrone 0.030405675952158234
+CloneHero 0.8455835854346577
+clubedosaas 1.4383009769062098
+Conures 0.5200535127527616
+corgi 2.0782329999613856
+cowboys 1.3691834507391607
+coys 1.3649245829714118
+CrusadeMemes 0.2074692795511694
+cuntsdownunder 0.02409015626843927
+DankLeft 1.2722953086769972
+dataisbeautiful 1.5813319386741727
+deadlockpw 0.27394547914881445
+DeadSpace 0.358262129123476
+deathgrips 0.8448236889692585
+Derailed 0.005148704895755874
+DeusVult 0.08636520204474671
+devastatingslaps 0.010966121386434543
+DogReactions 0.022229391083820972
+DogsWhoYell 0.01917795106049152
+EchoArena 0.1592051927752435
+Elephants 0.1039579949434924
+ExpensiveAccidents 0.05016176185685694
+Firefighting 0.4697798528861085
+forhonormemes 0.5362550031037427
+FragileWhiteRedditor 0.3731035462861223
+fuckwasps 0.28968797988654693
+funhaus 0.5993935900969755
+GetStickBugged 0.07325208983238383
+GodofWar 1.547178598225143
+golf 4.594443472210958
+gumballmemes 0.022646764192082683
+HeavyFuckingRain 0.006712496681709229
+HiTMAN 0.9528809067063729
+iamapieceofshit 0.24032879765940648
+iDiedLookingAtThis 0.22420908184256372
+insanepeoplefacebook 7.190188638914123
+interesting 0.7609164363322752
+invaderzim 0.20783545857511454
+Justrolledintotheshop 1.9470195081804123
+KeanuReeves 0.07513471058896845
+Kirby 1.4082222175705943
+LesbianCringe 0.01390129565224107
+Madden 5.129231473010064
+MafiaTheGame 1.4790285459104806
+Maine 1.0514563021442322
+melbourne 2.052717696013181
+montageparodies 0.04327267667756698
+MxRMods 6.472211699767303
+nba 7.074829931972789
+nhaa 3.9672272531263477
+NorthCarolina 1.1317183951551855
+NotHowDrugsWork 0.20649626823796183
+oddlyweird 0.11527588623156766
+Parkour 0.33007895032195267
+perfectlycutcry 0.007503245687527333
+PerfectlyCutMinecraft 0.005370087821117578
+PERSoNA 3.442871490439667
+Persona5 4.050392847466811
+PetTheDamnDog 0.1958189987725838
+Philippines 4.241786562947025
+playboicarti 4.858518882955915
+poker 1.8833096840679768
+Poorjudgement 0.0032273601247553986
+PostMalone 0.29211517001515397
+pranks 0.3057280554059673
+RimWorld 3.183588724346291
+RogueCompany 6.382070437566702
+RogueLineage 0.34157299377432127
+RubeGoldbergFails 0.015067488321646698
+rugbyunion 1.6668783042563935
+sadcringe 0.6371515466492719
+ScriptedCaucasianGIFs 0.03178674554724955
+SFM 1.0087747660109256
+ShittyShittyRainbow6 0.07511517450740036
+Simpleflips 0.05047650685315651
+singapore 2.3528794575524286
+Slipknot 0.7888089380758602
+SmashBrosStages 0.07073353381948728
+soccer 7.012560587898056
+starcraft 1.4828876909576088
+stevenuniverse 2.3095094545275097
+taiwan 0.7713093556729287
+TarkovMemes 1.0673605237245765
+techsupportgore 0.41874372215085826
+ThingsFightingIdiots 0.0018540267305103021
+TigerKing 0.21831722929393724
+toptalent 0.7612016293279023
+Trove 0.34256798688795886
+UneasyAlliance 0.11537117223391881
+unexpectedcommunism 0.2771388987513559
+unturned 0.329870975215547
+VineEnergy 0.00955737885514421
+WanderOverYonder 0.009766389221913021
+WatchDogsWoofInside 0.0587427576384822
+YMS 0.41770358490104764
+youtube_haiku 0.012750541960222406
+ZanClan 0.32749029075259783
+QSs 58
+processed chunk 0
+processed chunk 1
+processed chunk 2
+processed chunk 3
+processed chunk 4
+processed chunk 5
+processed chunk 6
+processed chunk 7
+processed chunk 8
+processed chunk 9
+processed chunk 10
+processed chunk 11
+processed chunk 12
+processed chunk 13
+processed chunk 14
+batchIndex 0
+secsUntilReset 10
+editMetaData {
+  rateLimitResetTimes: [ 1604163600679, 1604163616616, 1604163600212 ]
+}
+rateLimitResetTime 1604163616616
+fetchedRequests.length 31
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+batchIndex 0
+11111
+1
+2
+3
+usedQSs [
+  'interesting', 'takes',
+  'tell',        'play',
+  'Minecraft',   'character',
+  'house',       'reaction',
+  'caught',      'very',
+  'someone',     'horse',
+  'app',         'repost',
+  'happens',     'Streamer',
+  'Among'
+]
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+processed chunk 15
+batchIndex 1
+batchIndex 2
+processed chunk 16
+batchIndex 3
+processed chunk 17
+processed chunk 18
+batchIndex 4
+processed chunk 19
+4
+nonSearchQueries 0
+searchQueries 31
+groupedQueries 17
+groupedQueries * 3 51
+finished 3
+unfinished 14
+complementary 0
+withUnfetched 14
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 6290
+628920
+22
+process took: 30015
+batchIndex 5
+JSON file has been saved.
+processed chunk 20
+secsUntilReset 558
+editMetaData {
+  rateLimitResetTimes: [ 1604164200728, 1604163616616, 1604163600212 ]
+}
+rateLimitResetTime 1604164200728
+fetchedRequests.length 278
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+11111
+1
+2
+3
+usedQSs [
+  'bro',       'takes',    'Imagine',
+  'god',       'house',    'reaction',
+  'caught',    'very',     'someone',
+  'horse',     'app',      'repost',
+  'happens',   'Streamer', 'Among',
+  'Id',        'yall',     'live',
+  'Please',    'part',     'scary',
+  'wasnt',     'far',      'God',
+  'train',     'aint',     'credit',
+  'SpiderMan', 'Up',       'sent',
+  'VR',        'kids',     'expecting',
+  'remember',  'trick',    'through',
+  'scare',     'dead',     'interesting',
+  'filter',    'tell',     'play',
+  'Minecraft', 'Tim',      'character'
+]
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+processed chunk 21
+processed chunk 22
+processed chunk 23
+processed chunk 24
+processed chunk 25
+JSON file has been saved.
+processed chunk 0
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+processed chunk 26
+processed chunk 27
+processed chunk 28
+processed chunk 29
+processed chunk 30
+4
+nonSearchQueries 0
+searchQueries 278
+groupedQueries 103
+groupedQueries * 3 309
+finished 84
+unfinished 19
+complementary 0
+withUnfetched 19
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+QSs.length 6106
+610520
+22
+process took: 85314
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+0
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+processed chunk 31
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+JSON file has been saved.
+processed chunk 32
+processed chunk 33
+processed chunk 34
+processed chunk 35
+2
+processed chunk 36
+JSON file has been saved.
+3
+402
+maxQueriesToGenerate 25
+4
+processed chunk 37
+5
+processed chunk 38
+this.rawRequests 402
+batchIndex 0
+processed chunk 39
+processed chunk 40
+processed chunk 41
+batchIndex 1
+processed chunk 42
+processed chunk 43
+processed chunk 44
+batchIndex 2
+processed chunk 45
+batchIndex 3
+processed chunk 46
+processed chunk 47
+processed chunk 48
+batchIndex 4
+processed chunk 49
+secsUntilReset 377
+editMetaData {
+  rateLimitResetTimes: [ 1604164200728, 1604164200781, 1604163600212 ]
+}
+rateLimitResetTime 1604164200781
+fetchedRequests.length 206
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+11111
+1
+2
+JSON file has been saved.
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+Email sent: 250 2.0.0 OK  1604163825 d7sm2739708ejt.50 - gsmtp
+processed chunk 50
+processed chunk 51
+processed chunk 52
+processed chunk 53
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+JSON file has been saved.
+processed chunk 54
+processed chunk 55
+processed chunk 56
+processed chunk 57
+0
+processed chunk 58
+processed chunk 59
+processed chunk 60
+processed chunk 61
+2
+processed chunk 62
+JSON file has been saved.
+3
+557
+maxQueriesToGenerate 12
+4
+processed chunk 63
+5
+processed chunk 64
+this.rawRequests 557
+batchIndex 0
+processed chunk 65
+batchIndex 1
+processed chunk 66
+processed chunk 67
+processed chunk 68
+batchIndex 2
+processed chunk 69
+processed chunk 70
+batchIndex 3
+processed chunk 71
+processed chunk 72
+batchIndex 4
+processed chunk 73
+batchIndex 5
+processed chunk 74
+processed chunk 75
+processed chunk 76
+batchIndex 6
+processed chunk 77
+processed chunk 78
+secsUntilReset 209
+editMetaData {
+  rateLimitResetTimes: [ 1604164200728, 1604164200781, 1604164199875 ]
+}
+rateLimitResetTime 1604164199875
+fetchedRequests.length 352
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+processed chunk 79
+processed chunk 80
+processed chunk 81
+processed chunk 82
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+JSON file has been saved.
+processed chunk 83
+processed chunk 84
+processed chunk 85
+processed chunk 86
+0
+processed chunk 87
+processed chunk 88
+processed chunk 89
+processed chunk 90
+processed chunk 91
+2
+processed chunk 92
+JSON file has been saved.
+3
+252
+maxQueriesToGenerate 38
+4
+processed chunk 93
+5
+processed chunk 94
+this.rawRequests 252
+subs 59
+processed chunk 0
+processed chunk 1
+processed chunk 2
+processed chunk 3
+processed chunk 4
+cps 60
+batchIndex 0
+secsUntilReset 10
+editMetaData {
+  rateLimitResetTimes: [ 1604164200728, 1604164200781, 1604164216820 ]
+}
+rateLimitResetTime 1604164216820
+fetchedRequests.length 47
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+JSON file has been saved.
+processed chunk 0
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+0
+2
+JSON file has been saved.
+3
+546
+maxQueriesToGenerate 13
+4
+5
+this.rawRequests 546
+batchIndex 0
+batchIndex 1
+processed chunk 0
+batchIndex 2
+processed chunk 1
+batchIndex 3
+batchIndex 4
+processed chunk 2
+batchIndex 5
+secsUntilReset 541
+editMetaData {
+  rateLimitResetTimes: [ 1604164800709, 1604164200781, 1604164216820 ]
+}
+rateLimitResetTime 1604164800709
+fetchedRequests.length 303
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+processed chunk 3
+processed chunk 4
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+JSON file has been saved.
+processed chunk 5
+processed chunk 6
+0
+processed chunk 7
+2
+JSON file has been saved.
+3
+277
+maxQueriesToGenerate 36
+4
+processed chunk 8
+5
+this.rawRequests 277
+batchIndex 0
+processed chunk 9
+cps 61
+batchIndex 1
+batchIndex 2
+batchIndex 3
+batchIndex 4
+batchIndex 5
+secsUntilReset 418
+editMetaData {
+  rateLimitResetTimes: [ 1604164800709, 1604164800496, 1604164216820 ]
+}
+rateLimitResetTime 1604164800496
+fetchedRequests.length 292
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+JSON file has been saved.
+0
+2
+JSON file has been saved.
+3
+14
+maxQueriesToGenerate 58
+4
+5
+this.rawRequests 14
+batchIndex 0
+batchIndex 1
+batchIndex 2
+batchIndex 3
+batchIndex 4
+batchIndex 5
+batchIndex 6
+processed chunk 0
+secsUntilReset 354
+editMetaData {
+  rateLimitResetTimes: [ 1604164800709, 1604164800496, 1604164800533 ]
+}
+rateLimitResetTime 1604164800533
+fetchedRequests.length 336
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+processed chunk 1
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+JSON file has been saved.
+processed chunk 2
+processed chunk 3
+0
+processed chunk 4
+processed chunk 5
+2
+JSON file has been saved.
+3
+104
+maxQueriesToGenerate 50
+4
+processed chunk 6
+5
+this.rawRequests 104
+processed chunk 7
+processed chunk 8
+processed chunk 9
+cps 62
+processed chunk 0
+processed chunk 1
+processed chunk 2
+processed chunk 3
+processed chunk 4
+processed chunk 5
+processed chunk 6
+processed chunk 7
+processed chunk 8
+processed chunk 9
+cps 63
+batchIndex 0
+secsUntilReset 10
+editMetaData {
+  rateLimitResetTimes: [ 1604164800709, 1604164818443, 1604164800533 ]
+}
+rateLimitResetTime 1604164818443
+fetchedRequests.length 50
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+JSON file has been saved.
+0
+2
+JSON file has been saved.
+3
+79
+maxQueriesToGenerate 52
+4
+5
+this.rawRequests 79
+batchIndex 0
+batchIndex 1
+batchIndex 2
+batchIndex 3
+batchIndex 4
+batchIndex 5
+batchIndex 6
+batchIndex 7
+secsUntilReset 517
+editMetaData {
+  rateLimitResetTimes: [ 1604165400646, 1604164818443, 1604164800533 ]
+}
+rateLimitResetTime 1604165400646
+fetchedRequests.length 380
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+[ 'Meme Clips' ]
+PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+Ignoring invalid configuration option passed to Connection: useUTC. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid 
+configuration option to a Connection
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+////////////////////////////////////
+1
+JSON file has been saved.
+4
+2
+JSON file has been saved.
+3
+0
+maxQueriesToGenerate 59
+4
+5
+this.rawRequests 0
+batchIndex 0
+batchIndex 1
+
+<--- Last few GCs --->
+
+[13288:0000010A590A2A30]  6989364 ms: Mark-sweep 2044.8 (2051.7) -> 2040.7 (2046.8) MB, 1240.0 / 0.0 ms  (+ 60.1 ms in 9 steps since start of marking, biggest step 40.9 ms, walltime since start of marking 1323 ms) (average mu = 0.080, current mu = 0.022) [13288:0000010A590A2A30]  6989374 ms: Scavenge 2042.7 (2048.1) -> 2042.8 (2049.6) MB, 5.7 / 0.0 ms  (average mu = 0.080, current mu = 0.022) allocation failure
+
+
+<--- JS stacktrace --->
+
+FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
+ 1: 00007FF78AF9363F napi_wrap+128063
+ 2: 00007FF78AF32836 v8::base::CPU::has_sse+35142
+ 3: 00007FF78AF334F6 v8::base::CPU::has_sse+38406
+ 4: 00007FF78B749F4E v8::Isolate::ReportExternalAllocationLimitReached+94
+ 5: 00007FF78B732021 v8::SharedArrayBuffer::Externalize+833
+ 6: 00007FF78B5FE57C v8::internal::Heap::EphemeronKeyWriteBarrierFromCode+1436
+ 7: 00007FF78B6097D0 v8::internal::Heap::ProtectUnprotectedMemoryChunks+1312
+ 8: 00007FF78B6062F4 v8::internal::Heap::PageFlagsAreConsistent+3204
+ 9: 00007FF78B5FBB13 v8::internal::Heap::CollectGarbage+1283
+10: 00007FF78B5FA184 v8::internal::Heap::AddRetainedMap+2452
+11: 00007FF78B621E1F v8::internal::Factory::NewRawTwoByteString+95
+12: 00007FF78B437484 v8::internal::ParseInfo::set_script+18468
+13: 00007FF78B437027 v8::internal::ParseInfo::set_script+17351
+14: 00007FF78B7495CC v8::ValueDeserializer::ReadValue+476
+ 1: 00007FF78AF9363F napi_wrap+128063
+ 2: 00007FF78AF32836 v8::base::CPU::has_sse+35142
+ 3: 00007FF78AF334F6 v8::base::CPU::has_sse+38406
+ 4: 00007FF78B749F4E v8::Isolate::ReportExternalAllocationLimitReached+94
+ 5: 00007FF78B732021 v8::SharedArrayBuffer::Externalize+833
+ 6: 00007FF78B5FE57C v8::internal::Heap::EphemeronKeyWriteBarrierFromCode+1436
+ 7: 00007FF78B6097D0 v8::internal::Heap::ProtectUnprotectedMemoryChunks+1312
+ 8: 00007FF78B6062F4 v8::internal::Heap::PageFlagsAreConsistent+3204
+ 9: 00007FF78B5FBB13 v8::internal::Heap::CollectGarbage+1283
+10: 00007FF78B5FA184 v8::internal::Heap::AddRetainedMap+2452
+11: 00007FF78B621E1F v8::internal::Factory::NewRawTwoByteString+95
+12: 00007FF78B437484 v8::internal::ParseInfo::set_script+18468
+13: 00007FF78B437027 v8::internal::ParseInfo::set_script+17351
+14: 00007FF78B7495CC v8::ValueDeserializer::ReadValue+476
+15: 00007FF78AEF65E5 v8::internal::Scope::locals+12773
+16: 00007FF78AEF945B v8::internal::Scope::locals+24667
+17: 00007FF78AEF84A6 v8::internal::Scope::locals+20646
+18: 00007FF78AFDD03B uv_async_send+331
+19: 00007FF78AFDC7DC uv_loop_init+1212
+20: 00007FF78AFDC9A4 uv_run+244
+21: 00007FF78AEFAD43 v8::internal::Scope::locals+31043
+22: 00007FF78AF5A3D3 node::Start+275
+23: 00007FF78AE067AC RC4_options+339628
+24: 00007FF78BC4BE08 v8::internal::SetupIsolateDelegate::SetupHeap+1296248
+25: 00007FFFE9647C24 BaseThreadInitThunk+20
+26: 00007FFFEACACEA1 RtlUserThreadStart+33

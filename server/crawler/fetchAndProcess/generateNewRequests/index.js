@@ -1,0 +1,7 @@
+exports.getHotQueries = require('./getHotQueries')
+exports.getTopDayQueries = require('./getTopDayQueries')
+exports.getMaxQueriesToGenerate = require('./getMaxQueriesToGenerate')
+exports.getQSsForRawQueries = require('./getQSsForRawQueries')
+exports.getNextRawQueries = require('./getNextRawQueries')
+exports.getDupQueries = require('./getDupQueries')
+exports.getSubDataRequests = require('./getSubDataRequests')

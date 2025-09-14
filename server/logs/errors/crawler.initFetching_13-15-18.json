@@ -1,0 +1,12 @@
+{
+  "message": "vasd is not defined",
+  "name": "ReferenceError",
+  "stack": [
+    "ReferenceError: vasd is not defined",
+    "at module.exports (C:\\files\\coding\\SMMT\\server\\app\\crawl\\Crawler\\fetchRequests\\fetchRequestsInBatches.js:5:15)",
+    "at Crawler.fetchRequests (C:\\files\\coding\\SMMT\\server\\app\\crawl\\Crawler\\index.js:189:57)",
+    "at Timeout._onTimeout (C:\\files\\coding\\SMMT\\server\\app\\crawl\\Crawler\\index.js:155:150)",
+    "at listOnTimeout (internal/timers.js:549:17)",
+    "at processTimers (internal/timers.js:492:7)"
+  ]
+}

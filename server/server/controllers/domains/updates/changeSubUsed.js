@@ -1,0 +1,11 @@
+const { models } = require('../../../../db/setup')
+const { asyncForEach, handleRequestError } = require('../../../../utils')
+
+module.exports = async (data, res) => {
+
+  let { sub, domain } = data
+
+  let DSA = await models.DSA.findAll({ where: { domainName: domain.name, subredditName: sub.name}})
+  DSA[0].used = sub.used
+  await DSA[0].save()
+}

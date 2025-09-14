@@ -1,0 +1,9 @@
+{
+  "rateLimitResetTime": 0,
+  "fetching": false,
+  "processing": false,
+  "savingData": false,
+  "status": "inactive",
+  "domain": "all",
+  "pid": null
+}

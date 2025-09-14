@@ -1,0 +1,33 @@
+{
+  "name": ".labels resource collection extension",
+  "version": "1.0",
+  "manifest_version": 2,
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": false
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://localhost/*"
+      ],
+      "js": [
+        "contentScripts/SMMT.js"
+      ]
+    }
+  ],
+  "browser_action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "tabs",
+    "storage",
+    "http://localhost/*"
+  ],
+  "icons": {
+    "128": "icon128.png"
+  },
+  "content_security_policy": "script-src 'self' https://unpkg.com/react@16/umd/react.production.min.js https://unpkg.com/react-dom@16/umd/react-dom.production.min.js; object-src 'self'"
+}

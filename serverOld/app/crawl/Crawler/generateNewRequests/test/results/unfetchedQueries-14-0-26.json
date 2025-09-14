@@ -1,0 +1,58 @@
+[
+  {
+    "query": "guess",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "relevance",
+    "limit": 300
+  },
+  {
+    "query": "guess",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "hot",
+    "limit": 300
+  },
+  {
+    "query": "was",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "relevance",
+    "limit": 300
+  },
+  {
+    "query": "was",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "hot",
+    "limit": 300
+  },
+  {
+    "query": "is",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "relevance",
+    "limit": 300
+  },
+  {
+    "query": "is",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "hot",
+    "limit": 300
+  },
+  {
+    "query": "lot",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "relevance",
+    "limit": 300
+  },
+  {
+    "query": "lot",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "hot",
+    "limit": 300
+  }
+]

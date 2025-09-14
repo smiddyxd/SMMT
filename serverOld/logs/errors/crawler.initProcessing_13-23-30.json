@@ -1,0 +1,15 @@
+{
+  "message": "asdasd is not defined",
+  "name": "ReferenceError",
+  "stack": [
+    "ReferenceError: asdasd is not defined",
+    "at module.exports (C:\\files\\coding\\SMMT\\server\\app\\crawl\\Crawler\\processRequests\\queries\\shouldBeCombined.js:1:43)",
+    "at C:\\files\\coding\\SMMT\\server\\app\\crawl\\Crawler\\processRequests\\queries\\getGroupedQueries.js:11:9",
+    "at Array.reduce (<anonymous>)",
+    "at module.exports (C:\\files\\coding\\SMMT\\server\\app\\crawl\\Crawler\\processRequests\\queries\\getGroupedQueries.js:8:18)",
+    "at module.exports (C:\\files\\coding\\SMMT\\server\\app\\crawl\\Crawler\\processRequests\\index.js:51:24)",
+    "at processTicksAndRejections (internal/process/task_queues.js:97:5)",
+    "at async Crawler.processRequests (C:\\files\\coding\\SMMT\\server\\app\\crawl\\Crawler\\index.js:225:25)",
+    "at async Timeout._onTimeout (C:\\files\\coding\\SMMT\\server\\app\\crawl\\Crawler\\index.js:215:77)"
+  ]
+}

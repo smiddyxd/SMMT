@@ -1,0 +1,58 @@
+[
+  {
+    "query": "service",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "relevance",
+    "limit": 300
+  },
+  {
+    "query": "service",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "hot",
+    "limit": 300
+  },
+  {
+    "query": "than",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "relevance",
+    "limit": 300
+  },
+  {
+    "query": "than",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "hot",
+    "limit": 300
+  },
+  {
+    "query": "like",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "relevance",
+    "limit": 300
+  },
+  {
+    "query": "like",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "hot",
+    "limit": 300
+  },
+  {
+    "query": "x",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "relevance",
+    "limit": 300
+  },
+  {
+    "query": "x",
+    "time": "all",
+    "subreddit": "aww",
+    "sort": "hot",
+    "limit": 300
+  }
+]

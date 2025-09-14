@@ -1,0 +1,46 @@
+[
+  {
+    "uuid": "34e991ce-16cb-4fc5-9724-a8f8f584afbe",
+    "posts": "[\"690caa33-e893-48ab-9369-442ae38bff3a\",\"006a3a9f-bd9e-4a13-9b44-e8f2cb9d5a6a\"]",
+    "unfetchedQueries": "[{\"query\":\"guess\",\"time\":\"all\",\"subreddit\":\"aww\",\"sort\":\"relevance\",\"limit\":300},{\"query\":\"guess\",\"time\":\"all\",\"subreddit\":\"aww\",\"sort\":\"hot\",\"limit\":300}]",
+    "fetchedAt": "2020-10-02 13:29:16",
+    "queryString": "guess",
+    "queryType": null,
+    "createdAt": "2020-10-02 13:29:16",
+    "updatedAt": "2020-10-02 13:29:16",
+    "subredditName": "aww"
+  },
+  {
+    "uuid": "64d7b146-1f4e-4eb4-8130-f187fb6e8ee8",
+    "posts": "[\"690caa33-e893-48ab-9369-442ae38bff3a\",\"006a3a9f-bd9e-4a13-9b44-e8f2cb9d5a6a\"]",
+    "unfetchedQueries": "[{\"query\":\"was\",\"time\":\"all\",\"subreddit\":\"aww\",\"sort\":\"relevance\",\"limit\":300},{\"query\":\"was\",\"time\":\"all\",\"subreddit\":\"aww\",\"sort\":\"hot\",\"limit\":300}]",
+    "fetchedAt": "2020-10-02 13:29:16",
+    "queryString": "was",
+    "queryType": null,
+    "createdAt": "2020-10-02 13:29:16",
+    "updatedAt": "2020-10-02 13:29:16",
+    "subredditName": "aww"
+  },
+  {
+    "uuid": "b6e5ed5e-7278-47d0-a1cf-0ae0f6f74d02",
+    "posts": "[\"690caa33-e893-48ab-9369-442ae38bff3a\",\"006a3a9f-bd9e-4a13-9b44-e8f2cb9d5a6a\"]",
+    "unfetchedQueries": "[{\"query\":\"is\",\"time\":\"all\",\"subreddit\":\"aww\",\"sort\":\"relevance\",\"limit\":300},{\"query\":\"is\",\"time\":\"all\",\"subreddit\":\"aww\",\"sort\":\"hot\",\"limit\":300}]",
+    "fetchedAt": "2020-10-02 13:29:16",
+    "queryString": "is",
+    "queryType": null,
+    "createdAt": "2020-10-02 13:29:16",
+    "updatedAt": "2020-10-02 13:29:16",
+    "subredditName": "aww"
+  },
+  {
+    "uuid": "fc22b008-1930-42d4-9bde-95b311337d63",
+    "posts": "[\"690caa33-e893-48ab-9369-442ae38bff3a\",\"006a3a9f-bd9e-4a13-9b44-e8f2cb9d5a6a\"]",
+    "unfetchedQueries": "[{\"query\":\"lot\",\"time\":\"all\",\"subreddit\":\"aww\",\"sort\":\"relevance\",\"limit\":300},{\"query\":\"lot\",\"time\":\"all\",\"subreddit\":\"aww\",\"sort\":\"hot\",\"limit\":300}]",
+    "fetchedAt": "2020-10-02 13:29:16",
+    "queryString": "lot",
+    "queryType": null,
+    "createdAt": "2020-10-02 13:29:16",
+    "updatedAt": "2020-10-02 13:29:16",
+    "subredditName": "aww"
+  }
+]
